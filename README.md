@@ -10,15 +10,17 @@ The app is in development at SergeCore. **There is no public build to install ye
 
 ## What's implemented in engineering builds?
 - Enter, verify and save a compatible local streaming engine address. The connection check distinguishes a compatible reply, authentication requirement and a failed connection.
-- Submit magnet links or .torrent media descriptors to a compatible engine.
+- Passively refresh the engine's stream list; view available transfer speeds, peer counts and cache fill without silently activating saved streams.
+- Read five supported settings through trusted HTTPS; unavailable measurements are shown as unavailable, not zero.
+- Submit magnet links or .torrent media descriptors to a compatible engine and choose an external player.
 - Use an owner-enabled TV companion as a secondary viewing feature: local authenticated pairing, basic selected-player state and play/pause commands.
 
 These are implemented software paths, not a claim that every engine, TV or player is compatible. An accepted request is not proof of actual playback.
 
 ## What comes next?
-The primary product is the streaming engine management interface: engine connection and configuration, active streams, transfer speed, cache and buffer, diagnostics and stream parameters. Additional lifecycle actions will appear only where an engine provides a supported API and testing confirms their behavior. The TV companion and playback remote remain supporting features, not the main product.
+The primary product is the streaming engine management interface. Engineering builds now include connection, stream listing, available metrics and read-only settings. Additional lifecycle actions will appear only where an engine provides a supported API and testing confirms their behavior. The TV companion and playback remote remain supporting features, not the main product.
 
-The full monitoring dashboard, tuning of engine parameters, and broader engine/TV compatibility are not yet released or verified on real devices.
+Editing settings, broader monitoring and hardware interoperability remain in development. Local automated checks passed; the reference engine and real Android/TV hardware have not yet passed end-to-end acceptance.
 
 ## Upstream Project
 Tivrenza targets the documented network API of **[TorrServer (YouROK/TorrServer)](https://github.com/YouROK/TorrServer)**, maintained under the GitHub account YouROK with project contributors. The official development branch is [master](https://github.com/YouROK/TorrServer/tree/master) and its engine release family is MatriX. The upstream [MatriX.153 release](https://github.com/YouROK/TorrServer/releases/tag/MatriX.153) is an engineering reference, not a confirmed compatibility statement. The upstream engine is licensed under the [GNU General Public License version 3](https://github.com/YouROK/TorrServer/blob/master/LICENSE).
