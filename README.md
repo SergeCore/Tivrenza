@@ -1,32 +1,50 @@
-# Tivrenza: TV & Media Remote
+# Tivrenza — Torrent Stream Manager
 
-![Tivrenza: TV & Media Remote, by SergeCore](brand/readme-banner.png)
+![Tivrenza — Torrent Stream Manager, by SergeCore](brand/readme-banner.png)
 
-**One remote. Endless entertainment.** · [Русский](README.ru.md)
+**Your streaming engine. Your control.** · [Русский](README.ru.md)
 
-Tivrenza is an Android remote in development at SergeCore. Its purpose is to let you choose a compatible screen or media server on your network, start playback and pick it up again without a cloud account. **There is no public build to install yet.**
+Tivrenza is a dedicated graphical management interface for configuring, controlling and monitoring torrent streaming engines.
 
-## Features
-The first release is being developed around local connections, playback controls and remembering where you stopped. Features that pass testing will be listed in its [release notes](CHANGELOG.md). These are development goals, not features of an available download.
+The app is in development at SergeCore. **There is no public build to install yet.**
+
+## What's implemented in engineering builds?
+- Enter, verify and save a compatible local streaming engine address. The connection check distinguishes a compatible reply, authentication requirement and a failed connection.
+- Submit magnet links or .torrent media descriptors to a compatible engine.
+- Use an owner-enabled TV companion as a secondary viewing feature: local authenticated pairing, basic selected-player state and play/pause commands.
+
+These are implemented software paths, not a claim that every engine, TV or player is compatible. An accepted request is not proof of actual playback.
+
+## What comes next?
+The primary product is the streaming engine management interface: engine connection and configuration, active streams, transfer speed, cache and buffer, diagnostics and stream parameters. Additional lifecycle actions will appear only where an engine provides a supported API and testing confirms their behavior. The TV companion and playback remote remain supporting features, not the main product.
+
+The full monitoring dashboard, tuning of engine parameters, and broader engine/TV compatibility are not yet released or verified on real devices.
+
+## Upstream Project
+Tivrenza targets the documented network API of **[TorrServer (YouROK/TorrServer)](https://github.com/YouROK/TorrServer)**, maintained under the GitHub account YouROK with project contributors. The official development branch is [master](https://github.com/YouROK/TorrServer/tree/master) and its engine release family is MatriX. The upstream [MatriX.153 release](https://github.com/YouROK/TorrServer/releases/tag/MatriX.153) is an engineering reference, not a confirmed compatibility statement. The upstream engine is licensed under the [GNU General Public License version 3](https://github.com/YouROK/TorrServer/blob/master/LICENSE).
+
+The engineering app is an independent graphical client: it communicates with a separately installed engine via its API and does not include that engine's executable or source code. Tivrenza does not claim ownership of TorrServer, and the two projects are not associated or endorsed unless explicitly stated by their owners. Only versions listed by a tested Tivrenza release will be supported.
 
 ## Supported devices and system requirements
-The intended setup is an Android phone and compatible TV, media box or media server on the same local network. Compatibility depends on the device and the connection method, not just the manufacturer. No hardware model is certified and no minimum public Android version is promised yet. The release will list the tested phone and TV versions separately.
+The intended setup is an Android phone and compatible local streaming engine. A TV or media box running the companion is optional for viewing controls. No hardware model is certified and no public Android requirement is promised yet. Requirements and supported engines will be listed with the first tested release.
 
 ## Screenshots
 The banner above is original product artwork. No release screenshots are available yet; artwork is not a screenshot of a working feature.
 
 ## Download and updates
-No official APK or store listing is available today. A verified release will distinguish the **phone** app from the **TV companion** and publish the version, tested devices, APK, SHA-256 checksum and signed update information. Until then, do not install files claiming to be an official Tivrenza release.
+No official APK or store listing is available today. A verified release will distinguish the **management app** from the optional **TV companion** and publish the version, tested devices and engines, APK, SHA-256 checksum and signed update information. Until then, do not install files claiming to be an official Tivrenza release.
 
 ## Privacy and support
-When you choose to send a media link or descriptor, your chosen server receives it. Read [Privacy](PRIVACY.md) for what stays on the device and what may leave it. [Support](SUPPORT.md) explains how to report a problem without sharing passwords, pairing codes or private links.
+When you choose to send a link or media descriptor, the selected engine receives it. Read [Privacy](PRIVACY.md) for what stays on the device and what may leave it. [Support](SUPPORT.md) explains how to report a problem without sharing passwords, pairing codes or private links.
 
 ## FAQ
-**Do I need a specific TV brand?** No single brand is the target. Check the compatibility list for your exact device once the first release is available.
+**Does Tivrenza include a streaming engine or content service?** No. It is designed to manage a compatible engine you configure. It does not provide a media catalogue or subscription to content.
+
+**Can I launch or stop a streaming engine from Tivrenza?** The first engineering slice checks and communicates with an existing engine. Future process-control actions depend on supported, verified engine APIs.
 
 **Is there a subscription?** Nothing is on sale. Free and Tivrenza Pro are planned editions; pricing, features and availability have not been announced.
 
-**Can I download just the phone app now?** Not yet. The first public release will identify which package you need for each type of device.
+**Do I need a TV?** A TV companion is a secondary viewing feature. Engineering work is focused on managing the engine from a phone.
 
 ## Developer
-**SergeCore** develops Tivrenza. This repository is for user information and official distribution, not the application's source code. [Distribution terms](LICENSE) · [Third-party notices](NOTICE.md)
+**SergeCore** develops Tivrenza. This repository is for user information and official distribution, not the application's source code. [Release notes](CHANGELOG.md) · [Distribution terms](LICENSE) · [Third-party notices](NOTICE.md)

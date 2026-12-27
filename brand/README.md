@@ -1,37 +1,29 @@
 # Tivrenza · Visual identity
 
-**Tivrenza: TV & Media Remote** · by **SergeCore**  
-*One remote. Endless entertainment.*
+**Tivrenza — Torrent Stream Manager** by **SergeCore**  
+*Your streaming engine. Your control.*
 
-## Files
+## English
 
-| Use | Artwork |
-| --- | --- |
-| App icon (512 × 512) | [SVG](app-icon.svg) · [PNG](app-icon.png) |
-| Full logo, on light backgrounds | [SVG](logo-on-light.svg) · [PNG](logo-on-light.png) |
-| Full logo, on dark backgrounds | [SVG](logo-on-dark.svg) · [PNG](logo-on-dark.png) |
-| Symbol only | [Light background](mark-on-light.svg) · [Dark background](mark-on-dark.svg) |
-| Wordmark only | [Light background](wordmark-on-light.svg) · [Dark background](wordmark-on-dark.svg) |
-| README banner (1600 × 480) | [SVG](readme-banner.svg) · [PNG](readme-banner.png) |
-| GitHub social preview (1280 × 640) | [PNG](social-preview.png) · [SVG](social-preview.svg) |
+Tivrenza is a graphical management shell for a separately running torrent streaming engine. Its name describes the product's purpose, not a claim that the current build implements every engine operation. Do not present it as a new engine, a general downloader or a universal TV remote. Do not depict provisional functions as screenshots or publish unverified compatibility claims.
 
-## Use
-
-The mark combines a **T** and a play triangle. Keep both pieces together. The wordmark is original vector lettering; use the supplied artwork, not a typed approximation. At small sizes, use the app icon or symbol, not the wide logo. Leave at least a third of the mark height as clear space around a logo placed alongside other material. Keep the aspect ratio; do not crop the brand text, stretch the mark or add glow and shadows. The decorative dial on the banners is an illustration, **not an app screenshot**.
-
-| Role | Color | Suggested combination |
+| Asset | Vector | Raster |
 | --- | --- | --- |
-| Ink | `#10262A` | Main dark surface and lettering on light |
-| Paper | `#F7FAF9` | Light surface |
-| Soft white | `#F4FFFD` | Primary text on Ink (15.43:1) |
-| Signal mint | `#79E5C8` | Accent on Ink (10.40:1), not text on Paper |
-| Deep teal | `#00675C` | Accent text on Paper (6.46:1) |
-| Mist | `#A6BDB9` | Secondary text on Ink (7.95:1) |
+| App icon · 512 × 512 | [SVG](app-icon.svg) | [PNG](app-icon.png) |
+| Full logo · dark / light surface | [dark](logo-on-dark.svg) / [light](logo-on-light.svg) | [dark](logo-on-dark.png) / [light](logo-on-light.png) |
+| Signature symbol · dark / light | [dark](mark-on-dark.svg) / [light](mark-on-light.svg) | [dark](mark-on-dark.png) / [light](mark-on-light.png) |
+| Wordmark · dark / light | [dark](wordmark-on-dark.svg) / [light](wordmark-on-light.svg) | [dark](wordmark-on-dark.png) / [light](wordmark-on-light.png) |
+| README banner · 1600 × 480 | [SVG](readme-banner.svg) | [PNG](readme-banner.png) |
+| GitHub social preview · 1280 × 640 | [SVG](social-preview.svg) | [PNG](social-preview.png) |
 
-Use native sans-serif for app UI and supporting text; the artwork does not require bundling a font. Keep the short label **Tivrenza** for a phone launcher and the full product name for first mention. “Tivrenza Pro” is reserved; a logo is not evidence that a paid edition or a feature is available.
+The two-piece T symbol and custom vector lettering identify the same product at different sizes. Use the symbol at launcher sizes. The banner's converging traces evoke packets flowing through a streaming engine: they are artwork, **not measurements or UI**. Leave clear space of at least one third of the symbol height. Never stretch, add shadows, substitute the wordmark with a font, or place fine light artwork on a light background.
 
-Suggested alt text for the banner: **“Tivrenza: TV & Media Remote, by SergeCore.”** Do not use branding to imply endorsement by a television manufacturer or app store.
+**Palette:** ink `#10262A`, paper `#F7FAF9`, soft white `#F4FFFD`, signal mint `#79E5C8`, deep teal `#00675C`, mist `#A6BDB9`. Use mint on ink; use deep teal rather than mint for accent text on paper. Use native sans-serif for supporting UI copy. Keep the launcher short label **Tivrenza**. **Tivrenza Pro** is reserved, not a release announcement.
 
-## Коротко по-русски
+Suggested alt text: **Tivrenza — Torrent Stream Manager. Your streaming engine. Your control. By SergeCore.**
 
-Название продукта: **Tivrenza: TV & Media Remote**. Разработчик: **SergeCore**. На телефоне лаконичная подпись **Tivrenza**, на телевизоре **Tivrenza ТВ**. Слоган оставляем в оригинале: **One remote. Endless entertainment.** Для светлого фона выбирай `on-light`, для тёмного — `on-dark`. Баннер показывает фирменную иллюстрацию, а не работающий экран. Не используй его вместо скриншота приложения.
+## По-русски
+
+**Tivrenza — Torrent Stream Manager** — графическая оболочка для управления отдельным движком торрент-стриминга. Это не новый движок и не универсальный пульт. При первом упоминании используйте полное название, на иконке — **Tivrenza**. Слоган не переводим: **Your streaming engine. Your control.**
+
+Знак и векторное написание можно ставить отдельно. Для маленького размера берите знак или иконку, не уменьшайте длинный логотип. Оставляйте свободное поле не меньше трети высоты знака. Для тёмного фона используйте светлый логотип, для светлого — тёмный. Линии на обложках иллюстрируют поток данных; это не скриншот, не график измерений и не обещание готовых функций. Не добавляйте на них вымышленные показатели.
