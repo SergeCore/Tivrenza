@@ -2,7 +2,7 @@
 
 ![Tivrenza — Torrent Stream Manager, by SergeCore](brand/readme-banner.png)
 
-**A graphical control panel for TorrServer on Android.** · [Русский](README.ru.md)
+**TV & Media Remote · A graphical control panel for TorrServer on Android.** · [Русский](README.ru.md)
 
 Tivrenza is an Android application for managing TorrServer (MatriX), monitoring torrent streams and controlling media playback. Instead of opening the server's web interface each time, you can configure and manage your streaming environment directly from your phone. The optional Tivrenza TV module extends the controls to Android TV and compatible media boxes.
 
@@ -15,14 +15,21 @@ Tivrenza is an Android application for managing TorrServer (MatriX), monitoring 
 - **Playback control:** manage play, pause, seek, audio and subtitle tracks, and playback history where supported.
 - **Android TV integration:** install the optional TV module and connect to a compatible television or media box for remote playback management.
 
-Tivrenza is being restored from the complete prior Torrent Assistant implementation. The release will be available only after compatibility and device checks; the feature list describes its intended full scope, not a guarantee of compatibility with every engine or player.
+The Android phone application combines a full engine settings panel, an overall streaming matrix, a per-torrent matrix and TV playback controls. Diagnostics can be enabled separately. Device, engine and player compatibility may vary.
 
 ## TorrServer
 Tivrenza is an independent graphical client for **[TorrServer](https://github.com/YouROK/TorrServer)** by YouROK and contributors. See the [upstream master branch](https://github.com/YouROK/TorrServer/tree/master) and [GPLv3 license](https://github.com/YouROK/TorrServer/blob/master/LICENSE). The streaming engine is installed separately. Tivrenza communicates through its network API and does not provide a media catalogue or subscription to content.
 
 ## Download and updates
 
-The Android phone application and optional TV module will be available separately in [Releases](https://github.com/SergeCore/Tivrenza/releases) once validated. Tested Android, TorrServer and TV versions will be listed with each release. There is no public APK available yet.
+| Component | Latest signed build |
+| --- | --- |
+| Tivrenza for Android phones | 1.63 |
+| Tivrenza TV module | 0.28 (included in the phone APK) |
+
+[Release notes](CHANGELOG.md) · [Install and configure TorrServe on Android TV](INSTALL.md) · [Releases](https://github.com/SergeCore/Tivrenza/releases)
+
+Public downloads are not available yet. The applications support signed update checks, downloading and installation prompts; the live update channel will become available when distribution starts. Use the same signed package to update without removing existing settings.
 
 ## Developer
 
