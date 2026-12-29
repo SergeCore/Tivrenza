@@ -33,6 +33,6 @@ Confirm that TorrServer is running, both devices share a local network (guest Wi
 - [TorrServe APK](https://github.com/YouROK/TorrServe/releases)
 - [TorrServer engine and documentation](https://github.com/YouROK/TorrServer)
 - [TorrServer releases for PC/NAS/other platforms](https://github.com/YouROK/TorrServer/releases)
-- [Tivrenza releases](https://github.com/SergeCore/Tivrenza/releases) (public downloads not yet available).
+- [Tivrenza releases](https://github.com/SergeCore/Tivrenza/releases) (current signed APKs for Android and TV).
 
 Only use content you are authorized to obtain and distribute.

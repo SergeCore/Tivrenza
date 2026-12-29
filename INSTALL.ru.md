@@ -33,6 +33,6 @@
 - [TorrServe APK](https://github.com/YouROK/TorrServe/releases)
 - [TorrServer (MatriX) — движок и документация](https://github.com/YouROK/TorrServer)
 - [TorrServer — релизы для ПК/NAS/других платформ](https://github.com/YouROK/TorrServer/releases)
-- [Tivrenza — релизы](https://github.com/SergeCore/Tivrenza/releases) (публичный доступ ещё не открыт).
+- [Tivrenza — релизы](https://github.com/SergeCore/Tivrenza/releases) (актуальные подписанные APK для Android и ТВ).
 
 Используйте только контент, на получение и распространение которого у вас есть права.
