@@ -24,15 +24,16 @@ Actual Tivrenza screens: server connection and playback, both independent cache 
 
 <p align="center">
   <a href="screenshots/01-home-playback.jpg"><img src="screenshots/01-home-playback.jpg" width="220" alt="Playback controls" title="Playback controls"></a>
+  <a href="screenshots/06-home-connected.jpg"><img src="screenshots/06-home-connected.jpg" width="220" alt="Connected server (no active playback)" title="Connected server (no active playback)"></a>
   <a href="screenshots/02-server-cache.jpg"><img src="screenshots/02-server-cache.jpg" width="220" alt="Overall cache" title="Overall cache"></a>
-  <a href="screenshots/03-torrent-matrix.jpg"><img src="screenshots/03-torrent-matrix.jpg" width="220" alt="Torrent matrix" title="Torrent matrix"></a>
 </p>
-<p align="center"><b>Playback controls · Overall cache · Torrent matrix</b></p>
+<p align="center"><b>Playback controls · Connected server (no active playback) · Overall cache</b></p>
 <p align="center">
+  <a href="screenshots/03-torrent-matrix.jpg"><img src="screenshots/03-torrent-matrix.jpg" width="220" alt="Torrent matrix" title="Torrent matrix"></a>
   <a href="screenshots/04-server-settings.jpg"><img src="screenshots/04-server-settings.jpg" width="220" alt="Server settings" title="Server settings"></a>
   <a href="screenshots/05-tv-connection.jpg"><img src="screenshots/05-tv-connection.jpg" width="220" alt="TV connection" title="TV connection"></a>
 </p>
-<p align="center"><b>Server settings · TV connection</b></p>
+<p align="center"><b>Torrent matrix · Server settings · TV connection</b></p>
 
 The demonstration uses the open movie [Sintel](https://durian.blender.org/about/) — Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 
@@ -103,7 +104,7 @@ Detailed instructions, troubleshooting and official download links: [Full setup 
 
 [Releases](https://github.com/SergeCore/Tivrenza/releases) · [Release notes](CHANGELOG.md) · [Full setup guide](INSTALL.md)
 
-The current signed releases and update channel are prepared. Downloads presently require authorized access to this repository. Tivrenza supports signed update checks, downloading and installation prompts; installation is confirmed on the device. Use the same signed package to update without removing existing settings. Availability of features depends on the engine, device, and media player.
+The current APKs are available to download free of charge without a GitHub account. Tivrenza supports automatic signed update checks and APK downloads; the user confirms installation on the device. Application source code is not published: this repository is the official distribution page. Use the same signed package to update without removing existing settings. Availability of features depends on the engine, device, and media player.
 
 ## Developer
 

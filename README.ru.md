@@ -24,15 +24,16 @@ Tivrenza подключает ваш смартфон к TorrServer и, при �
 
 <p align="center">
   <a href="screenshots/01-home-playback.jpg"><img src="screenshots/01-home-playback.jpg" width="220" alt="Пульт воспроизведения" title="Пульт воспроизведения"></a>
+  <a href="screenshots/06-home-connected.jpg"><img src="screenshots/06-home-connected.jpg" width="220" alt="Подключение без воспроизведения" title="Подключение без воспроизведения"></a>
   <a href="screenshots/02-server-cache.jpg"><img src="screenshots/02-server-cache.jpg" width="220" alt="Общая матрица" title="Общая матрица"></a>
-  <a href="screenshots/03-torrent-matrix.jpg"><img src="screenshots/03-torrent-matrix.jpg" width="220" alt="Матрица торрента" title="Матрица торрента"></a>
 </p>
-<p align="center"><b>Пульт воспроизведения · Общая матрица · Матрица торрента</b></p>
+<p align="center"><b>Пульт воспроизведения · Подключение без воспроизведения · Общая матрица</b></p>
 <p align="center">
+  <a href="screenshots/03-torrent-matrix.jpg"><img src="screenshots/03-torrent-matrix.jpg" width="220" alt="Матрица торрента" title="Матрица торрента"></a>
   <a href="screenshots/04-server-settings.jpg"><img src="screenshots/04-server-settings.jpg" width="220" alt="Настройки сервера" title="Настройки сервера"></a>
   <a href="screenshots/05-tv-connection.jpg"><img src="screenshots/05-tv-connection.jpg" width="220" alt="Подключение ТВ" title="Подключение ТВ"></a>
 </p>
-<p align="center"><b>Настройки сервера · Подключение ТВ</b></p>
+<p align="center"><b>Матрица торрента · Настройки сервера · Подключение ТВ</b></p>
 
 Для демонстрации используется открытый фильм [Sintel](https://durian.blender.org/about/) — Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 
@@ -103,7 +104,7 @@ Tivrenza является самостоятельной надстройкой 
 
 [Релизы](https://github.com/SergeCore/Tivrenza/releases) · [История версий](CHANGELOG.md) · [Полная инструкция](INSTALL.ru.md)
 
-Актуальные подписанные сборки и канал обновлений подготовлены. Для скачивания пока нужен доступ к репозиторию. Приложения поддерживают проверку подписанных обновлений, загрузку и предложение установки; установка подтверждается на устройстве. Устанавливайте новую версию с той же подписью поверх старой, чтобы сохранить настройки. Возможности управления зависят от движка, устройства и используемого проигрывателя.
+Скачивание актуальных APK доступно бесплатно, без входа в GitHub. Поддерживаются подписанные автоматические проверки обновлений и загрузка APK; установку подтверждает пользователь на устройстве. Исходный код приложения не публикуется: это официальная страница распространения. Устанавливайте новую версию с той же подписью поверх старой, чтобы сохранить настройки. Возможности управления зависят от движка, устройства и используемого проигрывателя.
 
 ## Разработчик
 

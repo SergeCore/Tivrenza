@@ -2,9 +2,9 @@
 
 ## 1.64 / TV 0.28 — актуальные версии / current releases
 
-**RU.** На главном экране единый подзаголовок Torrent Stream Manager; остальной функционал, положение элементов и ТВ-модуль 0.28 сохранены. Обе APK и файлы OTA подписаны постоянными сертификатами.
+**RU.** На главном экране единый подзаголовок Torrent Stream Manager; остальной функционал, положение элементов и ТВ-модуль 0.28 сохранены. Обе APK и файлы OTA подписаны постоянными сертификатами. Витрина и каналы обновлений открыты; загрузка обоих APK и проверка контрольных сумм и подписей OTA выполнены без авторизации.
 
-**EN.** Unified the home screen subtitle with Torrent Stream Manager branding. Functionality, layout and TV module 0.28 are unchanged. Both APKs and OTA files are signed with their permanent keys.
+**EN.** Unified the home screen subtitle with Torrent Stream Manager branding. Functionality, layout and TV module 0.28 are unchanged. Both APKs and OTA files are signed with their permanent keys. Public downloads and both OTA manifests were verified without authentication.
 
 ## 1.63 / TV 0.28 — previous version / предыдущая версия
 
