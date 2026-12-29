@@ -2,7 +2,7 @@
 
 ![Tivrenza — Torrent Stream Manager, by SergeCore](brand/readme-banner.png)
 
-**TV & Media Remote · A complete graphical control panel for TorrServer on Android.** · [Русский](README.ru.md)
+**A complete graphical control panel for TorrServer on Android.** · [Русский](README.ru.md)
 
 Tivrenza connects your Android phone to a TorrServer instance and, optionally, an Android TV or media box. It puts everyday server administration, stream monitoring and playback controls in one place. You can manage the streaming engine without repeatedly opening its web interface or switching between separate utility apps.
 
@@ -35,6 +35,28 @@ Actual Tivrenza screens: server connection and playback, both independent cache 
 <p align="center"><b>Server settings · TV connection</b></p>
 
 The demonstration uses the open movie [Sintel](https://durian.blender.org/about/) — Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
+## Manage several rooms and devices
+
+Create named TorrServer profiles for each location, for example **Living room**, **Bedroom** or **PC / NAS**. Tivrenza stores up to 32 server profiles, including the address and port. Select a profile from the switcher to change the server you are viewing, without having to type its address again. Add, rename or edit profiles in the profile manager. For a single server, the switcher can be hidden.
+
+TV connections and playback history are associated with the selected server profile, so you can set up the TV box corresponding to each room and switch to it. Each server retains its own stream list and settings. Switching the profile changes which server Tivrenza controls; it does not automatically move streams between servers.
+
+**Example:** start a film on the living-room box, switch to the bedroom profile to inspect its cache and transfer rates, or manage the server running on a separate PC without disturbing the other server's configuration.
+
+## Detailed server and playback tools
+
+| Area | Available controls |
+| --- | --- |
+| Buffer and storage | RAM cache size, preload percentage, read-ahead, responsive reading, disk cache, server-side cache directory and clearing disk cache on stop when supported. |
+| Network and bandwidth | Download/upload limits, disabling upload, per-torrent connection limits, peer port, idle torrent disconnect timeout, IPv6, TCP/uTP, UPnP, DHT, PEX and local peer discovery. |
+| Trackers and engine | Tracker-list URL, trackers and retracker policy, peer encryption, local network advertisement and server name. Options depend on the engine version. |
+| Media and history | .torrent and magnet import, file selection, preloading, rename/stop/remove entries, playback controls, remember viewing position, viewing history, supported audio and subtitle tracks. |
+| Advanced engine features | DLNA, M3U playlists, display of active torrents in the file browser, JSON storage of engine settings/viewing history and supported debug logging. |
+| Safe configuration | Read current settings before editing, show human-readable values, suggested cache settings, backup/restore previous settings and separate measurement/diagnostic tools. |
+| TV and interface | Phone-based TV discovery and pairing, TV-module and TorrServe client management, Russian/English interface, appearance settings, signed phone/TV updates. |
+
+The controls displayed depend on what the connected engine actually reports. Not every TorrServer build exposes every parameter; Tivrenza does not invent a value for an unavailable setting. The two cache matrices are live monitoring tools, not decorative charts. The diagnostics switch controls additional troubleshooting rather than ordinary status information.
 
 ## How TorrServe, TorrServer and Tivrenza work together
 
@@ -76,12 +98,12 @@ Detailed instructions, troubleshooting and official download links: [Full setup 
 
 | Component | Latest signed build |
 | --- | --- |
-| Tivrenza for Android phones | 1.63 |
-| Tivrenza TV module | 0.28 (included in the phone APK) |
+| [Tivrenza for Android phones — APK](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-164/tivrenza-phone-production-164.apk) | 1.64 |
+| [Tivrenza TV module — APK](https://github.com/SergeCore/Tivrenza/releases/download/tv-production-28/tivrenza-tv-production-28.apk) | 0.28 (included in the phone APK) |
 
 [Releases](https://github.com/SergeCore/Tivrenza/releases) · [Release notes](CHANGELOG.md) · [Full setup guide](INSTALL.md)
 
-Public downloads are not available yet. Tivrenza supports signed update checks, downloading and installation prompts; the live update channel will become available when distribution starts. Use the same signed package to update without removing existing settings. Availability of features depends on the engine, device, and media player.
+The current signed releases and update channel are prepared. Downloads presently require authorized access to this repository. Tivrenza supports signed update checks, downloading and installation prompts; installation is confirmed on the device. Use the same signed package to update without removing existing settings. Availability of features depends on the engine, device, and media player.
 
 ## Developer
 

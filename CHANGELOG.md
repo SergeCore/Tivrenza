@@ -1,9 +1,15 @@
 # Release notes / История версий
 
-## 1.63 / TV 0.28 — latest signed build / последняя подписанная сборка
+## 1.64 / TV 0.28 — актуальные версии / current releases
+
+**RU.** На главном экране единый подзаголовок Torrent Stream Manager; остальной функционал, положение элементов и ТВ-модуль 0.28 сохранены. Обе APK и файлы OTA подписаны постоянными сертификатами.
+
+**EN.** Unified the home screen subtitle with Torrent Stream Manager branding. Functionality, layout and TV module 0.28 are unchanged. Both APKs and OTA files are signed with their permanent keys.
+
+## 1.63 / TV 0.28 — previous version / предыдущая версия
 
 ### Русский
-- Восстановлено прежнее расположение версий клиента и сервера; заголовок TV & Media Remote рядом с названием приложения.
+- Восстановлено прежнее расположение версий клиента и сервера; подзаголовок рядом с названием приложения.
 - Общая матрица и матрица торрента доступны независимо от диагностики; сохранены данные и визуальные показатели.
 - Обновлены обнаружение сервера в локальной сети, работа с IP/портом, авторизация приставки, восстановление соединения и состояние пульта.
 - Исправлены отдельные задержки команд проигрывателя, устаревшие состояния подключения и переходы при переименовании.
@@ -12,7 +18,7 @@
 - APK подписаны постоянными сертификатами; проверка на реальных устройствах продолжается. Публичный выпуск ещё не открыт.
 
 ### English
-- Restored the original client/server version layout and TV & Media Remote heading.
+- Restored the original client/server version layout and subtitle layout.
 - Both overall and per-torrent matrices remain independent of diagnostics.
 - Improved local server discovery, address handling, TV authorization, reconnect states and remote control.
 - Addressed player command delays, stale connection state and rename navigation.

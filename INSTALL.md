@@ -15,8 +15,8 @@
 
 ## 2. Connect Tivrenza on your phone
 1. Install [Tivrenza](https://github.com/SergeCore/Tivrenza/releases). Connect your phone and TV box to the same trusted local network.
-2. Tap refresh to discover available servers; if discovery fails, enter the actual address and port in a server profile (example: `192.168.1.50:8090`).
-3. Check connectivity and client/server versions. If TorrServer requires authentication, use your own credentials.
+2. Tap refresh to discover available servers; if discovery fails, enter the actual address and port in a named server profile (you can save separate profiles for different rooms or devices; example: `192.168.1.50:8090`).
+3. Check connectivity and client/server versions. If TorrServer requires authentication and denies access, check whether your chosen connection is supported; do not disable authentication or expose the server to the internet.
 4. Configure cache, buffering and connection settings. Start with server defaults on devices with limited memory.
 5. Add an authorized magnet or .torrent and inspect the overall and individual streaming matrices.
 
