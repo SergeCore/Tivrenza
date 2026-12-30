@@ -8,7 +8,9 @@ Tivrenza connects your Android phone to a TorrServer instance and, optionally, a
 
 It is useful when TorrServer runs on a TV box, a PC, a NAS or another device on your network and you want to monitor or control it from your phone.
 
-**Current public beta: [Tivrenza 1.77](https://github.com/SergeCore/Tivrenza/releases/tag/phone-production-177) · TV companion 0.28 · Android 8.0+.**
+**Current public beta: [Tivrenza 1.78](https://github.com/SergeCore/Tivrenza/releases/tag/phone-production-178) · TV companion 0.28 · Android 8.0+.**
+
+> **Important for older versions:** If the in-app update download fails, [download Tivrenza 1.78 APK](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-178/tivrenza-phone-production-178.apk) and install it over the existing app without uninstalling. The signing certificate is unchanged. The GitHub download path is corrected for future OTA updates.
 
 ## What you can do
 
@@ -102,7 +104,7 @@ Detailed instructions, troubleshooting and official download links: [Full setup 
 
 | Component | Latest signed build |
 | --- | --- |
-| [Tivrenza for Android phones — APK](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-177/tivrenza-phone-production-177.apk) | 1.77 |
+| [Tivrenza for Android phones — APK](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-178/tivrenza-phone-production-178.apk) | 1.78 |
 | [Tivrenza TV module — APK](https://github.com/SergeCore/Tivrenza/releases/download/tv-production-28/tivrenza-tv-production-28.apk) | 0.28 (included in the phone APK) |
 
 [Releases](https://github.com/SergeCore/Tivrenza/releases) · [Release notes](CHANGELOG.md) · [Full setup guide](INSTALL.md)

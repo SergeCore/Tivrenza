@@ -27,6 +27,9 @@
 4. Test playback, pause and seeking with a compatible player. After successful pairing, existing authorization should be reused. Only authorize your own phone on a trusted network.
 
 ## App updates
+
+> **Important for older versions:** If the in-app update download fails, [download Tivrenza 1.78 APK](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-178/tivrenza-phone-production-178.apk) and install it over the existing app without uninstalling. The signing certificate is unchanged. The GitHub download path is corrected for future OTA updates.
+
 The home screen offers a new signed phone update when available. Tap the offer to download and install; Android asks you to confirm installation. The existing TV companion version 0.28 remains current.
 
 ## Troubleshooting

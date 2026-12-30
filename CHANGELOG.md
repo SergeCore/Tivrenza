@@ -1,6 +1,16 @@
 # Release notes / История версий
 
-## 1.77 / TV 0.28 — актуальные версии / current releases
+## 1.78 / TV 0.28 — актуальные версии / current releases
+
+**RU.** Исправлена загрузка подписанного APK после изменения GitHub пути перенаправления. Оба поддерживаемых пути разрешены только на прежних доверенных HTTPS-хостах; контроль подписи, хеша, длины и идентификатора APK сохранён. Все возможности 1.77 без изменений.
+
+> **Важно для пользователей более ранних версий.** Если встроенная загрузка обновления завершается ошибкой, [скачайте APK Tivrenza 1.78](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-178/tivrenza-phone-production-178.apk) и установите поверх старой версии, не удаляя приложение. Подпись сохранена. Исправлен путь загрузки GitHub для последующих OTA-обновлений.
+
+**EN.** Fixed signed APK downloads after GitHub changed its asset redirect path. The current and legacy paths are accepted only on the existing trusted HTTPS hosts; signature, hash, length and APK identity verification remain unchanged. All 1.77 features preserved.
+
+> **Important for older versions:** If the in-app update download fails, [download Tivrenza 1.78 APK](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-178/tivrenza-phone-production-178.apk) and install it over the existing app without uninstalling. The signing certificate is unchanged. The GitHub download path is corrected for future OTA updates.
+
+## 1.77 / TV 0.28 — предыдущая публичная версия / previous public release
 
 ### Русский — изменения с 1.64
 
