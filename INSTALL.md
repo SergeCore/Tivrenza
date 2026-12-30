@@ -28,9 +28,9 @@
 
 ## App updates
 
-> **Important for older versions:** If the in-app update download fails, [download Tivrenza 1.78 APK](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-178/tivrenza-phone-production-178.apk) and install it over the existing app without uninstalling. The signing certificate is unchanged. The GitHub download path is corrected for future OTA updates.
+> **Important for older versions:** If the in-app update download fails, [download Tivrenza 1.80 APK](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-180/tivrenza-phone-production-180.apk) and install it over the existing app without uninstalling. The signing certificate is unchanged. Redirect handling and download recovery are improved. If TV 0.28 cannot download the update, install the bundled module from Tivrenza 1.80 or [install TV 0.30 APK](https://github.com/SergeCore/Tivrenza/releases/download/tv-production-30/tivrenza-tv-production-30.apk) over the existing TV app.
 
-The home screen offers a new signed phone update when available. Tap the offer to download and install; Android asks you to confirm installation. The existing TV companion version 0.28 remains current.
+The home screen offers a new signed phone update when available. Tap the offer to download and install; Android asks you to confirm installation. The bundled TV companion 0.30 has a single automatic check-and-download toggle; installation requires confirmation.
 
 ## Troubleshooting
 Confirm that TorrServer is running, both devices share a local network (guest Wi-Fi may isolate them), and the IP and port are correct. Verify the server address in your phone browser. Do not remove profiles or reinstall when a connection temporarily fails.

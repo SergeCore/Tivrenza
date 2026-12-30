@@ -8,9 +8,9 @@ Tivrenza подключает ваш смартфон к TorrServer и, при �
 
 Приложение предназначено для тех, у кого TorrServer работает на приставке, компьютере, NAS или другом устройстве в домашней сети и кто хочет удобно управлять им с телефона.
 
-**Актуальная публичная бета: [Tivrenza 1.78](https://github.com/SergeCore/Tivrenza/releases/tag/phone-production-178) · ТВ-модуль 0.28 · Android 8.0+.**
+**Актуальная публичная бета: [Tivrenza 1.80](https://github.com/SergeCore/Tivrenza/releases/tag/phone-production-180) · ТВ-модуль 0.30 · Android 8.0+.**
 
-> **Важно для пользователей более ранних версий.** Если встроенная загрузка обновления завершается ошибкой, [скачайте APK Tivrenza 1.78](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-178/tivrenza-phone-production-178.apk) и установите поверх старой версии, не удаляя приложение. Подпись сохранена. Исправлен путь загрузки GitHub для последующих OTA-обновлений.
+> **Важно для пользователей более ранних версий.** Если встроенная загрузка обновления завершается ошибкой, [скачайте APK Tivrenza 1.80](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-180/tivrenza-phone-production-180.apk) и установите поверх старой версии, не удаляя приложение. Подпись сохранена. Улучшена обработка перенаправлений и восстановления загрузки. Если ТВ 0.28 не скачивает обновление, установите встроенный модуль из Tivrenza 1.80 или [скачайте TV 0.30 APK](https://github.com/SergeCore/Tivrenza/releases/download/tv-production-30/tivrenza-tv-production-30.apk) поверх старого ТВ-приложения.
 
 ## Возможности приложения
 
@@ -104,8 +104,8 @@ Tivrenza является самостоятельной надстройкой 
 
 | Компонент | Последняя подписанная сборка |
 | --- | --- |
-| [Tivrenza для Android — APK](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-178/tivrenza-phone-production-178.apk) | 1.78 |
-| [Модуль Tivrenza TV — APK](https://github.com/SergeCore/Tivrenza/releases/download/tv-production-28/tivrenza-tv-production-28.apk) | 0.28 (входит в APK для телефона) |
+| [Tivrenza для Android — APK](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-180/tivrenza-phone-production-180.apk) | 1.80 |
+| [Модуль Tivrenza TV — APK](https://github.com/SergeCore/Tivrenza/releases/download/tv-production-30/tivrenza-tv-production-30.apk) | 0.30 (входит в APK для телефона) |
 
 [Релизы](https://github.com/SergeCore/Tivrenza/releases) · [История версий](CHANGELOG.md) · [Полная инструкция](INSTALL.ru.md)
 
