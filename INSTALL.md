@@ -28,9 +28,9 @@
 
 ## App updates
 
-> **Important for older versions:** If the in-app update download fails, [download Tivrenza 1.81 APK](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-181/tivrenza-phone-production-181.apk) and install it over the existing app without uninstalling. The signing certificate is unchanged. Redirect handling and download recovery are improved. If TV 0.28 cannot download the update, install the bundled module from Tivrenza 1.81 or [install TV 0.30 APK](https://github.com/SergeCore/Tivrenza/releases/download/tv-production-30/tivrenza-tv-production-30.apk) over the existing TV app.
+> **Important for older versions:** If the in-app update download fails, [download Tivrenza 1.81 APK](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-181/tivrenza-phone-production-181.apk) and install it over the existing app without uninstalling. Redirect handling and download recovery are improved. If TV 0.28 cannot download the update, install the bundled module from Tivrenza 1.81 or [install TV 0.30 APK](https://github.com/SergeCore/Tivrenza/releases/download/tv-production-30/tivrenza-tv-production-30.apk) over the existing TV app.
 
-The home screen offers a new signed phone update when available. Tap the offer to download and install; Android asks you to confirm installation. The phone and bundled TV companion 0.30 each have a single automatic check-and-download toggle; installation requires confirmation.
+The home screen offers a new phone update when available. Tap the offer to download and install; Android asks you to confirm installation. The phone and bundled TV companion 0.30 each have a single automatic check-and-download toggle; installation requires confirmation.
 
 ## Troubleshooting
 Confirm that TorrServer is running, both devices share a local network (guest Wi-Fi may isolate them), and the IP and port are correct. Verify the server address in your phone browser. Do not remove profiles or reinstall when a connection temporarily fails.
@@ -39,6 +39,6 @@ Confirm that TorrServer is running, both devices share a local network (guest Wi
 - [TorrServe APK](https://github.com/YouROK/TorrServe/releases)
 - [TorrServer engine and documentation](https://github.com/YouROK/TorrServer)
 - [TorrServer releases for PC/NAS/other platforms](https://github.com/YouROK/TorrServer/releases)
-- [Tivrenza releases](https://github.com/SergeCore/Tivrenza/releases) (current signed APKs for Android and TV).
+- [Tivrenza releases](https://github.com/SergeCore/Tivrenza/releases) (current APKs for Android and TV).
 
 Only use content you are authorized to obtain and distribute.

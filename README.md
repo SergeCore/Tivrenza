@@ -10,7 +10,7 @@ It is useful when TorrServer runs on a TV box, a PC, a NAS or another device on 
 
 **Current public beta: [Tivrenza 1.81](https://github.com/SergeCore/Tivrenza/releases/tag/phone-production-181) · TV companion 0.30 · Android 8.0+.**
 
-> **Important for older versions:** If the in-app update download fails, [download Tivrenza 1.81 APK](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-181/tivrenza-phone-production-181.apk) and install it over the existing app without uninstalling. The signing certificate is unchanged. Redirect handling and download recovery are improved. If TV 0.28 cannot download the update, install the bundled module from Tivrenza 1.81 or [install TV 0.30 APK](https://github.com/SergeCore/Tivrenza/releases/download/tv-production-30/tivrenza-tv-production-30.apk) over the existing TV app.
+> **Important for older versions:** If the in-app update download fails, [download Tivrenza 1.81 APK](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-181/tivrenza-phone-production-181.apk) and install it over the existing app without uninstalling. Redirect handling and download recovery are improved. If TV 0.28 cannot download the update, install the bundled module from Tivrenza 1.81 or [install TV 0.30 APK](https://github.com/SergeCore/Tivrenza/releases/download/tv-production-30/tivrenza-tv-production-30.apk) over the existing TV app.
 
 ## What you can do
 
@@ -21,7 +21,7 @@ It is useful when TorrServer runs on a TV box, a PC, a NAS or another device on 
 - **Control playback:** launch a compatible player on your connected television, pause, resume, stop, seek and adjust tracks or subtitles where the connected player supports them. See playback progress and remaining time.
 - **Playback information:** display the current torrent poster when available, explicit resolution and video format badges, seeders/peers and cache occupancy. Tap ⓘ for details and, on supported servers, one on-demand file analysis. Badges describe available metadata, not necessarily the active TV output.
 - **Manage your TV setup:** connect to Android TV or a compatible box, install/manage the appropriate TV companion module and TorrServe client, and check their versions.
-- **Diagnostics and updates:** optional diagnostics are separate from everyday warnings and the two matrices. Phone and TV updates are independently signed.
+- **Diagnostics and updates:** optional diagnostics are separate from everyday warnings and the two matrices. Phone and TV update automatically if enabled.
 
 ## Screenshots
 
@@ -60,7 +60,7 @@ TV connections and playback history are associated with the selected server prof
 | Media and history | .torrent and magnet import, file selection, preloading, rename/stop/remove entries, playback controls, remember viewing position, viewing history, supported audio and subtitle tracks. |
 | Advanced engine features | DLNA, M3U playlists, display of active torrents in the file browser, JSON storage of engine settings/viewing history and supported debug logging. |
 | Safe configuration | Read current settings before editing, show human-readable values, suggested cache settings, backup/restore previous settings and separate measurement/diagnostic tools. |
-| TV and interface | Phone-based TV discovery and pairing, TV-module and TorrServe client management, Russian/English interface, appearance settings, signed phone/TV updates. |
+| TV and interface | Phone-based TV discovery and pairing, TV-module and TorrServe client management, Russian/English interface, appearance settings, phone/TV updates. |
 
 The controls displayed depend on what the connected engine actually reports. Not every TorrServer build exposes every parameter; Tivrenza does not invent a value for an unavailable setting. The two cache matrices are live monitoring tools, not decorative charts. The diagnostics switch controls additional troubleshooting rather than ordinary status information.
 
@@ -102,14 +102,14 @@ Detailed instructions, troubleshooting and official download links: [Full setup 
 
 ## Download and updates
 
-| Component | Latest signed build |
+| Component | Latest version |
 | --- | --- |
 | [Tivrenza for Android phones — APK](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-181/tivrenza-phone-production-181.apk) | 1.81 |
 | [Tivrenza TV module — APK](https://github.com/SergeCore/Tivrenza/releases/download/tv-production-30/tivrenza-tv-production-30.apk) | 0.30 (included in the phone APK) |
 
 [Releases](https://github.com/SergeCore/Tivrenza/releases) · [Release notes](CHANGELOG.md) · [Full setup guide](INSTALL.md)
 
-The current APKs are available to download free of charge without a GitHub account. Tivrenza supports automatic signed update checks and APK downloads; the home screen offers the new version once it is detected, and the user confirms installation on the device. Application source code is not published: this repository is the official distribution page. Use the same signed package to update without removing existing settings. Availability of features depends on the engine, device, and media player.
+The current APKs are available to download free of charge without a GitHub account. Tivrenza supports automatic update checks and APK downloads; the home screen offers the new version once it is detected, and the user confirms installation on the device. Application source code is not published: this repository is the official distribution page. Install updates over the existing app to preserve settings. Availability of features depends on the engine, device, and media player.
 
 ## Developer
 
