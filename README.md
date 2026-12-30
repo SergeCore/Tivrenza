@@ -8,6 +8,8 @@ Tivrenza connects your Android phone to a TorrServer instance and, optionally, a
 
 It is useful when TorrServer runs on a TV box, a PC, a NAS or another device on your network and you want to monitor or control it from your phone.
 
+**Current public beta: [Tivrenza 1.77](https://github.com/SergeCore/Tivrenza/releases/tag/phone-production-177) · TV companion 0.28 · Android 8.0+.**
+
 ## What you can do
 
 - **Connect and manage servers:** discover a server on your local network, enter its IP and port manually if necessary, save multiple profiles, switch between them and check the connection and engine versions.
@@ -15,12 +17,13 @@ It is useful when TorrServer runs on a TV box, a PC, a NAS or another device on 
 - **Add and manage torrents:** send a .torrent file or magnet link, view the list of streams and their files, select what to watch, stop transfers or remove completed entries.
 - **Monitor in real time:** the overall TorrServer cache matrix shows available buffered data and aggregate traffic. The per-torrent matrix shows cached blocks, reading window, current playback position and individual seed/peer and transfer statistics.
 - **Control playback:** launch a compatible player on your connected television, pause, resume, stop, seek and adjust tracks or subtitles where the connected player supports them. See playback progress and remaining time.
+- **Playback information:** display the current torrent poster when available, explicit resolution and video format badges, seeders/peers and cache occupancy. Tap ⓘ for details and, on supported servers, one on-demand file analysis. Badges describe available metadata, not necessarily the active TV output.
 - **Manage your TV setup:** connect to Android TV or a compatible box, install/manage the appropriate TV companion module and TorrServe client, and check their versions.
 - **Diagnostics and updates:** optional diagnostics are separate from everyday warnings and the two matrices. Phone and TV updates are independently signed.
 
 ## Screenshots
 
-Actual Tivrenza screens: server connection and playback, both independent cache matrices, server settings and the TV connection. Select any screenshot to view at full size.
+Actual Tivrenza screens from the previous release; the playback card and add menu have been updated in 1.77: server connection and playback, both independent cache matrices, server settings and the TV connection. Select any screenshot to view at full size.
 
 <p align="center">
   <a href="screenshots/01-home-playback.jpg"><img src="screenshots/01-home-playback.jpg" width="220" alt="Playback controls" title="Playback controls"></a>
@@ -87,7 +90,7 @@ Install Tivrenza and connect the phone to the same network as the server. Tap re
 
 ### 3. Add a stream and watch
 
-Use **.torrent** or **Magnet** on the home screen and send the selected, authorized content to the server. Open the list of torrents to view files, speeds and buffer state. Select the stream and **Watch on TV** if you have a compatible TV connection. The overall cache matrix and torrent matrix help you see how the stream is loading.
+Tap the **+ / torrent / magnet** button on the home screen, choose **.torrent** or **Magnet** and send the selected, authorized content to the server. Open the list of torrents to view files, speeds and buffer state. Select the stream and **Watch on TV** if you have a compatible TV connection. The overall cache matrix and torrent matrix help you see how the stream is loading.
 
 ### 4. Set up TV control if needed
 
@@ -99,12 +102,12 @@ Detailed instructions, troubleshooting and official download links: [Full setup 
 
 | Component | Latest signed build |
 | --- | --- |
-| [Tivrenza for Android phones — APK](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-164/tivrenza-phone-production-164.apk) | 1.64 |
+| [Tivrenza for Android phones — APK](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-177/tivrenza-phone-production-177.apk) | 1.77 |
 | [Tivrenza TV module — APK](https://github.com/SergeCore/Tivrenza/releases/download/tv-production-28/tivrenza-tv-production-28.apk) | 0.28 (included in the phone APK) |
 
 [Releases](https://github.com/SergeCore/Tivrenza/releases) · [Release notes](CHANGELOG.md) · [Full setup guide](INSTALL.md)
 
-The current APKs are available to download free of charge without a GitHub account. Tivrenza supports automatic signed update checks and APK downloads; the user confirms installation on the device. Application source code is not published: this repository is the official distribution page. Use the same signed package to update without removing existing settings. Availability of features depends on the engine, device, and media player.
+The current APKs are available to download free of charge without a GitHub account. Tivrenza supports automatic signed update checks and APK downloads; the home screen offers the new version once it is detected, and the user confirms installation on the device. Application source code is not published: this repository is the official distribution page. Use the same signed package to update without removing existing settings. Availability of features depends on the engine, device, and media player.
 
 ## Developer
 

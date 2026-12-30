@@ -1,6 +1,32 @@
 # Release notes / История версий
 
-## 1.64 / TV 0.28 — актуальные версии / current releases
+## 1.77 / TV 0.28 — актуальные версии / current releases
+
+### Русский — изменения с 1.64
+
+- Постер текущей раздачи на карточке плеера, если он доступен на TorrServer; кеширование изображений и поддержка HTTP/HTTPS. Без пустого места при отсутствии постера.
+- Привязка метаданных к текущему воспроизведению, включая внешние плееры: точное совпадение названия или идентификатора без произвольного выбора другой раздачи.
+- Компактные графические обозначения разрешения, видеокодеков, SDR, HDR10/HDR10+, Dolby Vision, HLG, 3D и других форматов из доступного описания; дополнительные сведения об озвучке и дорожках.
+- Сиды, пиры, процент заполнения кеша и подробная информация по кнопке ⓘ. При поддержке сервером — однократный анализ выбранного файла по запросу, с сохранением результата.
+- Более стабильная карточка воспроизведения: крупный постер, лаконичные строки, фиксированное место для времени окончания, единицы GB/MB и компактная прокручиваемая полоса значков.
+- Добавление .torrent и Magnet через одну графическую кнопку с понятным меню. Оба действия и управление соединением сохранены.
+- Сохранены управление TorrServer, профили, общая и индивидуальная матрицы, управление Android TV и действующая система обновлений. ТВ-модуль 0.28 без изменений.
+
+### English — changes since 1.64
+
+- Current torrent artwork on the playback card when available from TorrServer, cached and loaded via HTTP/HTTPS. No empty artwork placeholder.
+- Safer metadata matching for external playback using a matching identity or unambiguous title.
+- Compact graphic badges for explicit resolution, video codecs, SDR, HDR10/HDR10+, Dolby Vision, HLG, 3D and other available format tags; additional audio and track information.
+- Seeders, peers, cache occupancy percentage and detailed information via ⓘ. On supported servers, one on-demand file analysis with a saved result.
+- More stable playback layout, larger artwork, concise labels, reserved finish-time space, GB/MB units and a horizontally scrollable badge strip.
+- One compact torrent/Magnet menu, preserving both original actions and connection controls.
+- Existing TorrServer management, profiles, cache matrices, Android TV controls and update system preserved. TV companion 0.28 unchanged.
+
+**RU.** Подписано прежним релизным сертификатом. Поддержка анализа зависит от сервера, значки не подтверждают активный HDR-режим ТВ. Android 8.0+. Публичная бета.
+
+**EN.** Signed with the existing release certificate. File analysis depends on server support; format badges are not confirmation of TV HDR output. Android 8.0+. Public beta.
+
+## 1.64 / TV 0.28 — предыдущая публичная версия / previous public release
 
 **RU.** На главном экране единый подзаголовок Torrent Stream Manager; остальной функционал, положение элементов и ТВ-модуль 0.28 сохранены. Обе APK и файлы OTA подписаны постоянными сертификатами. Витрина и каналы обновлений открыты; загрузка обоих APK и проверка контрольных сумм и подписей OTA выполнены без авторизации.
 
