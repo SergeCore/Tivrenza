@@ -8,9 +8,9 @@ Tivrenza connects your Android phone to a TorrServer instance and, optionally, a
 
 It is useful when TorrServer runs on a TV box, a PC, a NAS or another device on your network and you want to monitor or control it from your phone.
 
-**Current public beta: [Tivrenza 1.80](https://github.com/SergeCore/Tivrenza/releases/tag/phone-production-180) · TV companion 0.30 · Android 8.0+.**
+**Current public beta: [Tivrenza 1.81](https://github.com/SergeCore/Tivrenza/releases/tag/phone-production-181) · TV companion 0.30 · Android 8.0+.**
 
-> **Important for older versions:** If the in-app update download fails, [download Tivrenza 1.80 APK](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-180/tivrenza-phone-production-180.apk) and install it over the existing app without uninstalling. The signing certificate is unchanged. Redirect handling and download recovery are improved. If TV 0.28 cannot download the update, install the bundled module from Tivrenza 1.80 or [install TV 0.30 APK](https://github.com/SergeCore/Tivrenza/releases/download/tv-production-30/tivrenza-tv-production-30.apk) over the existing TV app.
+> **Important for older versions:** If the in-app update download fails, [download Tivrenza 1.81 APK](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-181/tivrenza-phone-production-181.apk) and install it over the existing app without uninstalling. The signing certificate is unchanged. Redirect handling and download recovery are improved. If TV 0.28 cannot download the update, install the bundled module from Tivrenza 1.81 or [install TV 0.30 APK](https://github.com/SergeCore/Tivrenza/releases/download/tv-production-30/tivrenza-tv-production-30.apk) over the existing TV app.
 
 ## What you can do
 
@@ -104,7 +104,7 @@ Detailed instructions, troubleshooting and official download links: [Full setup 
 
 | Component | Latest signed build |
 | --- | --- |
-| [Tivrenza for Android phones — APK](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-180/tivrenza-phone-production-180.apk) | 1.80 |
+| [Tivrenza for Android phones — APK](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-181/tivrenza-phone-production-181.apk) | 1.81 |
 | [Tivrenza TV module — APK](https://github.com/SergeCore/Tivrenza/releases/download/tv-production-30/tivrenza-tv-production-30.apk) | 0.30 (included in the phone APK) |
 
 [Releases](https://github.com/SergeCore/Tivrenza/releases) · [Release notes](CHANGELOG.md) · [Full setup guide](INSTALL.md)

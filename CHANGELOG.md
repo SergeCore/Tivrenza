@@ -1,14 +1,20 @@
 # Release notes / История версий
 
-## 1.80 / TV 0.30 — актуальные версии / current releases
+## 1.81 / TV 0.30 — актуальные версии / current releases
+
+**RU.** В настройках телефона восстановлен единый переключатель автоматической проверки и загрузки обновлений, как на ТВ. Ручная проверка, подписанное OTA, исправления загрузки и все остальные функции сохранены. ТВ 0.30 без изменений.
+
+**EN.** Restored a single automatic check-and-download toggle in phone settings, consistent with TV. Manual checking, signed OTA, download fixes and other functionality are unchanged. TV 0.30 is unchanged.
+
+## 1.80 / TV 0.30 — заменена версией 1.81 / superseded by 1.81
 
 **RU.** Повышена надёжность OTA: поддержка перенаправлений GitHub без привязки к пути CDN, ограниченные повторные запросы при временных ошибках, проверка и восстановление загрузки, понятные сообщения. Проверка при запуске и восстановлении сети учитывает настройки пользователя. На ТВ возвращён единый переключатель автоматической проверки и загрузки. Постоянные сертификаты и остальной функционал сохранены, установка только с подтверждением.
 
-**Важно:** если старая версия не скачивает обновление, [установите Tivrenza 1.80](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-180/tivrenza-phone-production-180.apk) поверх имеющегося приложения. Для ТВ 0.28 используйте встроенный модуль 0.30 из новой версии телефона или [APK TV 0.30](https://github.com/SergeCore/Tivrenza/releases/download/tv-production-30/tivrenza-tv-production-30.apk). Не удаляйте приложение.
+**Важно:** если старая версия не скачивает обновление, [установите Tivrenza 1.81](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-181/tivrenza-phone-production-181.apk) поверх имеющегося приложения. Для ТВ 0.28 используйте встроенный модуль 0.30 из новой версии телефона или [APK TV 0.30](https://github.com/SergeCore/Tivrenza/releases/download/tv-production-30/tivrenza-tv-production-30.apk). Не удаляйте приложение.
 
 **EN.** More resilient OTA: GitHub CDN redirect handling, bounded retries for transient errors, verified download recovery and clearer error messages. Checks on launch and network recovery respect user settings. Restored a single check-and-download toggle on TV. Permanent signing certificates and existing functionality retained; installation requires confirmation.
 
-**Important:** if an older app cannot download an update, [install Tivrenza 1.80](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-180/tivrenza-phone-production-180.apk) over the installed version. For TV 0.28, use the bundled 0.30 module or [TV 0.30 APK](https://github.com/SergeCore/Tivrenza/releases/download/tv-production-30/tivrenza-tv-production-30.apk). Do not uninstall.
+**Important:** if an older app cannot download an update, [install Tivrenza 1.81](https://github.com/SergeCore/Tivrenza/releases/download/phone-production-181/tivrenza-phone-production-181.apk) over the installed version. For TV 0.28, use the bundled 0.30 module or [TV 0.30 APK](https://github.com/SergeCore/Tivrenza/releases/download/tv-production-30/tivrenza-tv-production-30.apk). Do not uninstall.
 
 ## 1.78 / TV 0.28 — предыдущая публичная версия / previous public release
 
